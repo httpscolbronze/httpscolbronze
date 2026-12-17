@@ -7,14 +7,6 @@
 </div>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/httpscolbronze/httpscolbronze/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/httpscolbronze/httpscolbronze/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/httpscolbronze/httpscolbronze/output/github-contribution-grid-snake.svg">
-  </picture>
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/abhirudh-bijukumar-0b3637269/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
@@ -53,4 +45,12 @@
 </p>
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=httpscolbronze&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/httpscolbronze/httpscolbronze/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/httpscolbronze/httpscolbronze/output/github-contribution-grid-snake.svg">
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/httpscolbronze/httpscolbronze/output/github-contribution-grid-snake.svg">
+  </picture>
 </p>
